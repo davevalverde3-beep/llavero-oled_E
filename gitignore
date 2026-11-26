@@ -1,0 +1,12 @@
+# Arduino / PlatformIO
+build/
+.pio/
+.vscode/
+*.elf
+*.bin
+*.hex
+
+# Sistema
+.DS_Store
+Thumbs.db
+~$*
